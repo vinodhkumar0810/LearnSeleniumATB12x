@@ -1,5 +1,5 @@
 package com.thetestingacedemy.ex15_Selenium_Exceptions;
-import com.thetestingacademy.CommonToAll;
+import com.thetestingacedemy.CommonToAll;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;

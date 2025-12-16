@@ -16,4 +16,5 @@ public class Lab42_RL_P1 {
         WebElement span_element = driver.findElement(By.xpath("//span[text()=\"Years of Experience\"]"));
 
         driver.findElement(with(By.xpath("exp-2")).toRightOf(span_element)).click();
+    }
 }

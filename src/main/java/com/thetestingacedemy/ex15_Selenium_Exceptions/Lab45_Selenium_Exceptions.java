@@ -7,7 +7,6 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 public class Lab45_Selenium_Exceptions {
     @Test
-}
 public void test_selenium_exceptions() {
 
     WebDriver driver = new ChromeDriver();
